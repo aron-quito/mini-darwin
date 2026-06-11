@@ -1,5 +1,0 @@
-<Simulation version="4.6.0">
-   <XMLScript Type="XMLScript">Simulation/celulita_prueba.xml</XMLScript>
-   <PythonScript Type="PythonScript">Simulation/celulita_prueba.py</PythonScript>
-   <Resource Type="Python">Simulation/celulita_pruebaSteppables.py</Resource>
-</Simulation>
